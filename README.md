@@ -1,7 +1,7 @@
 ## Hi, and welcome 👋
 
 ## About me
-I'm a transformative technical writer who uses data to drive content strategy. I bring improved efficiency, meaningful collaboration, and higher customer satisfaction wherever I go.
+I'm a catalyst, a technical writer who uses data to drive content strategy. I bridge complex technical concepts with user-friendly documentation, and have demonstrated expertise in AI/LLM implementation and API documentation, content strategy, and content optimization. The aspects of tech writing that I enjoy most are improving documentation, meaningful collaboration with others, and demonstrating the organizational value of tech writing..
  
 
 ## Skills
