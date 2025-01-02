@@ -26,7 +26,6 @@ I'm a transformative technical writer who uses data to drive content strategy. I
 | High blood sugar can cause changes in brain function  |Article|  Rewrote a health advice article for visual style and clarity. Originally sourced from [The Detroit News](https://www.detroitnews.com/story/life/advice/2020/02/18/keith-roach-high-blood-sugar-can-cause-changes-brain-function/111330948/). |
 | NYC HOPWA EHR | User manual | The eCOMPAS HOPWA Manual was a 197-page training and reference guide created for the New York City Department of Health and Mental Hygiene (DOHMH), who uses the eCOMPAS data management system to record, monitor, and report on medical, housing, and other federally-funded services for people living with HIV/AIDS in NYC.<p><p>I inherited the responsibility when I was promoted to System Support Manager, and revamping the manual each year was something I looked forward to. I was also the only person able to do this level of work because I had knowledge of the system and word processing software; other staff had one or the other. <p>**Outcomes:** <ul><li>Reduced completion time by 75%, from 8 months to 8 weeks or fewer each year.</li><li>Improved UX and therefore CSAT by introducing document features such as color-coded reference tips, hotlinks, and detailed screenshots enabling users to follow along easily on complex system screens.</li></ul> |
 
-
 ---
 [![](https://visitcount.itsvg.in/api?id=britvanblake&icon=0&color=0)](https://visitcount.itsvg.in)
 
