@@ -1,17 +1,7 @@
-<details>
-|Consulting documents|Overhauled the KB to shift from implementation to customer outcomes, improving product usability and adoption. This effort aligned with an internal focus on value realization, and reinforced the organization's commitment to customer success in the evolving tech landscape.|<li>Overhauled 25 key knowledge base articles, directly supporting the pivot.</li> <li>Optimized article structure.</li> <li>Streamlined the user journey from the home page.</li> <li>Modernized the information architecture (IA).</li> <li>Optimized visual elements to increase user engagement.</li> </ul>|**Outcomes:**<ul><li> Improved flow and reading comprehension.</li><li>Faster self-service, reduced time to solve needs events. </li><li>Addressed emerging market trends, including the integration of Generative AI topics into knowledge workflows.</li></ul>|
-
-|[Analytics API documentation](https://expert-help.nice.com/Integrations_and_Extending_Content/Analytics_API) | Structured API docs enabled reporting outside of the product UI, and agnostic BI integration, to facilitate data-driven decision making for improved outcomes and performance, which elevated the customer experience and fostered stronger product engagement and satisfaction. | <ul><li>Created parameter tables through rigorous validation of data returned from API endpoints</li><li>Collaborated with the Engineering team to address information gaps</li><li>Maintained uniform formatting across all documentation to streamline user experience</li></ul>|**Outcomes:**<ul><li> Simplified process and comprehensive documentation.</li><li>Expedited customer onboarding and increased usage of API services.</li><li>Revenue growth and customer retention through increased product usage.</li></ul> |
-
-| [AI and LLM documentation](https://expert-help.nice.com/Integrations_and_Extending_Content/Expert_AI_and_LLM_features) | Built onboarding resources and IA, improving ExpertAI adoption and reducing support load. | <ul><li>Completed 10 articles as part of internal documentation around ExpertAI and LLM knowledge.</li><li>Authored and structured 85 documents supporting customer adoption through all stages of AI tool implementation, from LLM education and content preparation to generative response testing.</li><li>Created resources for pilot groups, evaluation frameworks, and leadership buy-in materials based on customer needs and feedback.</li><li>Created a page to consolidate related internal configurations into a single source of truth.</li></ul>|**Outcomes:**<ul><li>Ensured understanding and practical knowledge, which positioned Expert as leaders in AI and enabled effective support of customers throughout their AI journeys.</li><li>Improved consistency, flow, and user understanding of overall documentation.</li><li>Increased leadership buy-in, resulting in higher product adoption rates.</li><li>Faster onboarding and feature setup, leading to increased customer satisfaction.</li><li>Decreased feature setup time on internal and customer sites.</li><li>Reduced Support and CSM escalations despite higher feature adoption and usage.</li></ul>
-
-</details>
-
-
 ## Core Competencies
 - **Process innovation:** Release management optimization, cross-team workflow improvement
 - **Technical writing:** API documentation, implementation guides, user manuals
-- - **Strategic documentation:** Style guide development, information architecture, content strategy alignment
+- **Strategic documentation:** Style guide development, information architecture, content strategy alignment
 - **Emerging technologies:** AI/LLM documentation, content optimization for machine learning applications  
 
 ----
@@ -29,9 +19,11 @@ A selection of projects and documentation I've worked on, broken into three cate
 
 **AI & LLM implementation resources** | [📖 View documentation](https://expert-help.nice.com/Integrations_and_Extending_Content/Expert_AI_and_LLM_features)
 - **Challenge:** Customers struggled with AI feature adoption from initial pilot through full production deployment in an evolving AI landscape
-- **Solution:** Authored and structured 85 comprehensive documents supporting customer adoption through all implementation stages, from foundational LLM education and content preparation to advanced generative response testing, evaluation frameworks, and leadership buy-in materials
+- **Solution:** Authored and structured 95 comprehensive documents---10 internal and 85 external---supporting customer adoption through all implementation stages, from foundational LLM education and content preparation to advanced generative response testing, evaluation frameworks, and leadership buy-in materials
 - **Impact:**
-  - Positioned Expert platform users for successful AI deployments, reduced support and customer success escalations despite significantly higher feature adoption
+  - Positioned Expert platform users for successful AI deployments
+  - Increased leadership buy-in, reducing barriers for customers to begin AI feature adoption
+  - Reduced support and customer success escalations despite significantly higher feature adoption
   - Decreased feature setup time across both internal and customer environments
 </details>
 
@@ -55,7 +47,7 @@ A selection of projects and documentation I've worked on, broken into three cate
   - Enabled faster self-service resolution, reducing time-to-solve for customer needs
   - Successfully addressed evolving market demands around AI knowledge workflows
 
-**Style Guide development and implementation** | [📖 View implementation](https://expert-help.nice.com)
+**Style Guide development and implementation** | [📖 View implementation throughout KB](https://expert-help.nice.com)
 - **Challenge:** Inconsistent voice and tone across platform documentation created friction and reduced customer confidence in the product
 - **Solution:** Selected and customized a foundational style guide, identified and documented key differentiators for the product platform, systematically applied standards to existing documentation across the platform
 - **Impact:**
@@ -64,7 +56,14 @@ A selection of projects and documentation I've worked on, broken into three cate
 </details>
 
 <details>
-<summary><h3>Process Optimization & Technical Projects</h3>h3></summary>
+<summary><h3>Process Optimization & Technical Projects</h3></summary>
+
+**AI Search content optimization** | Platform enhancement
+- **Challenge:** In-product AI search sometimes returned irrelevant and outdated results, reducing confidence in the platform's AI capabilities and LLMs as a whole
+- **Solution:** Conducted a manual content audit of 1,210 cutomer-facing pages, and applied HTML tagging to strategically exclude content 33% of content from LLM indexing
+- **Impact:**
+  - Improved number of "acceptable" AI-generated responses within the platform 102% QoQ
+  - Increased user confidence in AI tools and generative search functionality
 
 **Product Architecture Diagram creation** | Internal planning tool
 - **Challenge:** Cross-functional teams lacked a shared, easily accessible and editable view of product architecture for effective planning and communication
@@ -75,23 +74,15 @@ A selection of projects and documentation I've worked on, broken into three cate
   - Improved collaboration among Product, Engineering, and DevOps teams
   - Reduced time-to-publish and technical requirements to update the diagram
 
-**AI Search content optimization** | Platform enhancement
-- **Challenge:** In-product AI search sometimes returned irrelevant and outdated results, reducing confidence in the platform's AI capabilities and LLMs as a whole
-- **Solution:** Conducted manual content audit and applied HTML tagging to strategically exclude content on <h5>NUMBER OF PAGES</h5> from LLM indexing
-- **Impact:**
-  - Improved accuracy of AI-generated responses within the platform <h5>BY WHAT PERCENT</h5>
-  - Increased user confidence in AI tools and generative search functionality
-
 **eCOMPAS HOPWA manual** | 📄 [View the NYC Department of Health project](projects/HOPWA.md) 
 - **Challenge:** Complex EHR software interface caused user errors and inefficient task completion for health department staff, complicated by missed deadlines and unclear visual aides
-- **Solution:** Comprehensive modernized redesign of user manual incorporating color-coded tooltips, strategic warnings, and visual callouts to improve user experience and reduce errors
+- **Solution:** Comprehensive modernized redesign of print-based user manual intended for web, incorporating color-coded tooltips and visuals, hotlinks, and anotated screenshots to improve user experience and reduce errors
 - **Impact:**
-  - Reduced task completion time by 75%
-  - Improved customer satisfaction scores by 102%
+  - Reduced HOPWA manual completion time by 75%
+  - Improved customer satisfaction scores by 28% YoY
   - Decreased support escalations from weekly to monthly for software usage issues
-
-**Expert Help Knowledge Base maintenance** | [📖 View Platform](https://success.mindtouch.com)
-- **Challenge:** Created, managed, and maintained comprehensive, current documentation for evolving SaaS platform serving diverse customer base
-- **Solution:** Ongoing maintenance and development of 3,500-page knowledge base to meet both customer self-service and internal team documentation requirements
-- **Impact:** Sustained customer self-service capabilities and supported 80-member internal team efficiency across multiple product areas
 </details>
+
+---
+
+🛵 [Brit Van Blake main page](https://github.com/britvanblake)
