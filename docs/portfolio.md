@@ -60,7 +60,7 @@ A selection of projects and documentation I've worked on, broken into three cate
 
 **AI Search content optimization** | Platform enhancement
 - **Challenge:** In-product AI search sometimes returned irrelevant and outdated results, reducing confidence in the platform's AI capabilities and LLMs as a whole
-- **Solution:** Conducted a manual content audit of 1,210 cutomer-facing pages, and applied HTML tagging to strategically exclude content 33% of content from LLM indexing
+- **Solution:** Conducted a manual content audit of 1,210 cutomer-facing pages, and applied HTML tagging to strategically exclude 33% of site content from LLM indexing
 - **Impact:**
   - Improved number of "acceptable" AI-generated responses within the platform 102% QoQ
   - Increased user confidence in AI tools and generative search functionality
