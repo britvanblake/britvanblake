@@ -4,7 +4,7 @@ I'm a catalyst, a transformative technical writer who uses data to drive content
 
 📁 [View my portfolio](https://github.com/britvanblake/britvanblake/blob/main/docs/portfolio.md)
 
-🎤 [Watch my LavaCon presentation to improve docs for AI and people](/docs/talks/2026-lavacon/README.md)
+🎤 [Watch my LavaCon presentation to improve your docs for AI and people](/docs/talks/2026-lavacon/README.md)
 
 
 ## Skills
