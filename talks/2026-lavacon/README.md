@@ -13,6 +13,6 @@ Key takeaways include how to:
 
 📊 **[View the slide deckeck](https://www.dropbox.com/scl/fi/ek20rdhanm8cj5o7mi88j/Van-Blake-Findable-Readable-Unstoppable.pdf)**
 
-📋 **[Download the content metrics cheat sheet](docs/2026-lavacon/content-metrics-cheat-sheet.png)**
+📋 **[Download the content metrics cheat sheet](docs/talks/2026-lavacon/content-metrics-cheat-sheet.png)**
 
 🐍 **[Message me for a sample Python script you can modify and use on your own documentation.](mailto:brit.vanblake@gmail.com?subject=LavaCon%20Python%script%request)**
