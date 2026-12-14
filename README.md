@@ -4,6 +4,9 @@ I'm a catalyst, a transformative technical writer who uses data to drive content
 
 📁 [View my portfolio](https://github.com/britvanblake/britvanblake/blob/main/docs/portfolio.md)
 
+🎤 [Watch my LavaCon presentation to improve docs for AI and people](/docs/talks/2026-lavacon/README.md)
+
+
 ## Skills
 ### 💻 Tech Stack
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=flat&logo=snowflake&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23EA4335?logo=github)
